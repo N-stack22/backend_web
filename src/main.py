@@ -16,9 +16,10 @@ async def lifespan(_: FastAPI):
 
 app = FastAPI(title="Personas API", version="0.1.0", lifespan=lifespan)
 
+default_cors = "https://frontend-web-s6au.onrender.com,http://localhost:4200"
 cors_origins = [
     origin.strip()
-    for origin in os.getenv("CORS_ORIGINS", "http://localhost:4200").split(",")
+    for origin in os.getenv("CORS_ORIGINS", default_cors).split(",")
     if origin.strip()
 ]
 
