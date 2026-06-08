@@ -14,4 +14,4 @@ services:
       - key: FIREBASE_PROJECT_ID
         value: cero-ac88e
       - key: CORS_ORIGINS
-        value: http://localhost:4200
+        value: https://frontend-web-s6au.onrender.com,http://localhost:4200
